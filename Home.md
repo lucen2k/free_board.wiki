@@ -7,3 +7,9 @@ Welcome to the free_board wiki!
 * Daunbi - http://daunbi.ersj.site
 * Leo - http://leo.ersj.site
 * Lucen - http://lucen.ersj.site
+
+게시판 디렉토리
+* Johnny - /var/www/web-ersj/johnny/board
+* Daunbi - /var/www/web-ersj/daunbi/board
+* Leo - /var/www/web-ersj/leo/board
+* Lucen - /var/www/web-ersj/lucen/board
